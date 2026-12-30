@@ -35,7 +35,7 @@
 
 ## 쓰기
 
-1. 초대 링크를 누르거나, 복사해 런처의 [+]에 붙여 넣습니다.
+1. 초대 링크를 누르거나, 복사해 런처의 [+]에 붙여 넣고 [추가]를 누릅니다.
 2. [로그인]을 누르면 브라우저에서 Microsoft 계정으로 로그인합니다. 비밀번호는 런처를 거치지 않습니다.
 3. [받고 플레이]를 누릅니다.
 
@@ -83,7 +83,7 @@
 
 | 누구에게 | 무엇을 |
 |---|---|
-| 서버 주인의 PC | 서버 목록, 콘텐츠 목록과 파일, 게임과 음성 접속. 마인크래프트 닉네임과 UUID를 보냅니다 |
+| 서버 주인의 PC | 서버 목록, 콘텐츠 목록과 파일, 게임과 음성 접속. 마인크래프트 닉네임과 UUID를 보냅니다. [추가]를 눌러 링크를 넣은 서버 주인에게만 연결합니다 |
 | iroh의 찾기 서비스와 중계 (`dns.iroh.link`, `*.relay.n0.iroh.link`) | 서버 주인의 PC를 찾고, 바로 이어지지 않으면 암호화된 내용을 중계합니다. 중계와 찾기 서비스는 내 IP 주소를 볼 수 있습니다 |
 | Microsoft, Xbox, Minecraft (`login.microsoftonline.com`, `user.auth.xboxlive.com`, `xsts.auth.xboxlive.com`, `api.minecraftservices.com`) | 로그인. 비밀번호는 브라우저의 Microsoft 화면에만 넣습니다 |
 | Mojang (`piston-meta.mojang.com`, `piston-data.mojang.com`, `launcher.mojang.com`, `libraries.minecraft.net`, `resources.download.minecraft.net`) | 버전 목록, 게임 파일, Java |
@@ -93,7 +93,7 @@
 | Modrinth (`api.modrinth.com`, `cdn.modrinth.com`) | 모드, 리소스팩, 셰이더. 찾는 말과 고른 분류, 서버의 버전과 로더, 프로젝트와 버전의 번호, 파일의 해시, 받을 파일과 그림의 주소를 보내고 파일은 보내지 않습니다 |
 | GitHub (`github.com`) | 런처의 새 버전 |
 
-- 설치 파일로 설치한 런처는 켤 때와 하루에 한 번 새 버전을 확인하고, [업데이트]를 눌러야 받습니다. 이 요청에는 앱 이름과 버전(`oli-launcher/1.0.0`)만 적습니다. 받은 버전은 만든 사람의 서명이 맞을 때만 씁니다.
+- 설치 파일로 설치한 런처는 켤 때와 하루에 한 번 새 버전을 확인하고, [업데이트]를 눌러야 받습니다. 이 요청에는 앱 이름과 버전(`oli-launcher/1.0.1`)만 적습니다. 받은 버전은 만든 사람의 서명이 맞을 때만 씁니다.
 - CurseForge에는 아무것도 묻지 않습니다. [CurseForge 열기]를 누르면 기본 브라우저로 그 페이지를 열고, 30분 동안 다운로드 폴더에 그 파일이 생기는지 봅니다. 찾기에서 열면 그 화면에 있는 30분 동안 새로 생기는 `.jar`, `.zip`, `.mrpack` 파일을 봅니다.
 - Forge와 NeoForge의 설치 프로그램과 게임은 각자 만든 곳의 프로그램이라, 다른 곳에 연결할 수 있습니다.
 - 직접 연결하면 서버 주인과 친구는 서로의 인터넷 주소를 알게 됩니다.
