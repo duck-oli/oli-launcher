@@ -40,6 +40,8 @@
 3. [받고 플레이]를 누릅니다.
 
 - 서버 주인이 보낸 모드는 내 PC에서 실행되는 프로그램입니다. 믿는 사람의 링크만 넣으세요.
+- 서버를 오른쪽 클릭하면 메뉴가 나옵니다. 끌어서 순서를 바꾸고 폴더로 묶을 수 있습니다.
+- [삭제]는 바로 되돌릴 수 있습니다.
 - 게임하는 동안에는 창을 닫아도 런처가 알림 영역에 남습니다.
 
 ## 안 될 때
@@ -93,7 +95,7 @@
 | Modrinth (`api.modrinth.com`, `cdn.modrinth.com`) | 모드, 리소스팩, 셰이더. 찾는 말과 고른 분류, 서버의 버전과 로더, 프로젝트와 버전의 번호, 파일의 해시, 받을 파일과 그림의 주소를 보내고 파일은 보내지 않습니다 |
 | GitHub (`github.com`) | 런처의 새 버전 |
 
-- 설치 파일로 설치한 런처는 켤 때와 하루에 한 번 새 버전을 확인하고, [업데이트]를 눌러야 받습니다. 이 요청에는 앱 이름과 버전(`oli-launcher/1.0.1`)만 적습니다. 받은 버전은 만든 사람의 서명이 맞을 때만 씁니다.
+- 설치 파일로 설치한 런처는 켤 때와 하루에 한 번 새 버전을 확인하고, [업데이트]를 눌러야 받습니다. 이 요청에는 앱 이름과 버전(`oli-launcher/1.1.0`)만 적습니다. 받은 버전은 만든 사람의 서명이 맞을 때만 씁니다.
 - CurseForge에는 아무것도 묻지 않습니다. [CurseForge 열기]를 누르면 기본 브라우저로 그 페이지를 열고, 30분 동안 다운로드 폴더에 그 파일이 생기는지 봅니다. 찾기에서 열면 그 화면에 있는 30분 동안 새로 생기는 `.jar`, `.zip`, `.mrpack` 파일을 봅니다.
 - Forge와 NeoForge의 설치 프로그램과 게임은 각자 만든 곳의 프로그램이라, 다른 곳에 연결할 수 있습니다.
 - 직접 연결하면 서버 주인과 친구는 서로의 인터넷 주소를 알게 됩니다.
@@ -103,6 +105,8 @@
 
 이 저장소에는 설치 파일과 새 버전(릴리스)을 둡니다. 소스 코드는 [duck-oli/oli-server-manager](https://github.com/duck-oli/oli-server-manager)에 있고, 릴리스마다 어느 커밋에서 빌드했는지 적습니다.
 
-런처 자체의 라이선스는 아직 정하지 않았습니다. 런처에 넣은 글꼴, 아이콘, 라이브러리의 라이선스는 [THIRD-PARTY-NOTICES.txt](https://github.com/duck-oli/oli-server-manager/blob/master/THIRD-PARTY-NOTICES.txt)에 있고, 설치한 폴더에도 같은 파일이 있습니다.
+라이선스: [GPL 3.0](LICENSE). 소스: https://github.com/duck-oli/oli-server-manager
+
+런처에 넣은 글꼴, 아이콘, 라이브러리의 라이선스는 [THIRD-PARTY-NOTICES.txt](https://github.com/duck-oli/oli-server-manager/blob/master/THIRD-PARTY-NOTICES.txt)에 있고, 설치한 폴더에도 같은 파일이 있습니다.
 
 마인크래프트와 Java는 런처에 들어 있지 않습니다. 각 제공처에서 받고, 각자의 조건을 따릅니다.
